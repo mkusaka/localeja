@@ -1,7 +1,7 @@
 import { defineManifest } from "@crxjs/vite-plugin";
 import packageJson from "../package.json";
 
-export default defineManifest({
+export default defineManifest<string>({
   name: "localeja",
   version: packageJson.version,
   description: "Force browser locale to Japanese (ja)",
